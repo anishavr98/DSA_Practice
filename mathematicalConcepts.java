@@ -1,3 +1,27 @@
+//Count digits of a number
+class CountDigitsOfNumber {
+    public static void main(String[] args) {
+        int n=23423573, count = 0;
+        while(n>0){
+            int ld = n%10;
+            count = count + 1;
+            n=n/10;
+        }
+        System.out.println(count);
+    }
+}
+
+// Prints the digits of a number by traversing the number.
+class DigitsOfNumber {
+    public static void main(String[] args) {
+       int n=34534543;
+       while(n>0){
+          int ld=n%10;
+          System.out.println(ld);
+          n=n/10;
+       }
+    }
+}
 /*Write a program that gets n as input and print the number of digits in the number
 
 Testcase 1 :
